@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Anmol 👋<br><br>CS student (B.Tech, UPES) | Python Automation & Scripting<br><br>I build tools that automate repetitive tasks — Excel reports, bots, <br>scrapers, and small business automation systems.<br><br>## 🔧 What I work with<br>- Python, Flask, OpenCV<br>- MySQL, Excel automation (openpyxl)<br>- IoT/hardware (ESP32-CAM)<br><br>
+Hi, I'm Anmol 👋<br><br>CS student (B.Tech, UPES) | Python Automation & Scripting<br><br>I build tools that automate repetitive tasks — Excel reports, bots, <br>scrapers, and small business automation systems.<br><br> What I work with<br>- Python, Flask, OpenCV<br>- MySQL, Excel automation (openpyxl)<br>- IoT/hardware (ESP32-CAM)<br><br>
 
 
 ## 🌐 Socials:
