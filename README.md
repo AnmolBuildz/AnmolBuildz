@@ -12,6 +12,11 @@ Hi, I'm Anmol 👋<br><br>CS student (B.Tech, UPES) | Python Automation & Script
 ![](https://streak-stats.demolab.com/?user=AnmolBuildz&theme=chartreuse-dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=AnmolBuildz&theme=chartreuse-dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+## 📌 Projects
+- [Face Recognition Attendance System](https://github.com/AnmolBuildz/Face-Recognition) — real-time attendance tracking using facial recognition, MySQL, and ESP32-CAM hardware integration
+- Sales Report Automation Tool — coming soon
+- Telegram Bot — coming soon
+
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
 
